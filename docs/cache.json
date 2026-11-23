@@ -1,4 +1,10 @@
 {
+  "https://temporal.io/blog/a-conversation-with-zoominfo": {
+    "date": "2026-11-23T12:00:00+00:00",
+    "description": "See how ZoomInfo uses Temporal to coordinate tens of thousands of concurrent AI agents, prioritize customer work, and manage retries at scale.",
+    "title": "How ZoomInfo keeps customer AI requests first in line with Temporal",
+    "url": "https://temporal.io/blog/a-conversation-with-zoominfo"
+  },
   "https://temporal.io/blog/ai-framework-integrations": {
     "date": "2026-10-30T12:00:00+00:00",
     "description": "Temporal integrations for Google ADK, OpenAI Agents SDK, AWS Strands, LangGraph, and more are GA. Here to add Durable Execution to your agents.",
