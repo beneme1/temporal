@@ -29,6 +29,12 @@
     "title": "Building a reliable AI agent with OSCAR",
     "url": "https://temporal.io/blog/building-a-reliable-ai-agent-with-oscar"
   },
+  "https://temporal.io/blog/durable-digest-november-highlights": {
+    "date": "2026-11-24T12:00:00+00:00",
+    "description": "Explore new integrations, hands-on tutorials, and examples of building reliable applications.",
+    "title": "Durable Digest: November 2026",
+    "url": "https://temporal.io/blog/durable-digest-november-highlights"
+  },
   "https://temporal.io/blog/durable-digest-october-highlights": {
     "date": "2026-11-03T12:00:00+00:00",
     "description": "Explore Octoberâs product updates and practical examples of building reliable applications with Temporal.",

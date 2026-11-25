@@ -6,7 +6,14 @@
     <description>Articles from temporal.io/blog, scraped by a GitHub Actions workflow.</description>
     <language>en</language>
     <atom:link href="https://beneme1.github.io/temporal/temporal-blog.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 23 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 24 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Durable Digest: November 2026</title>
+      <link>https://temporal.io/blog/durable-digest-november-highlights</link>
+      <guid isPermaLink="true">https://temporal.io/blog/durable-digest-november-highlights</guid>
+      <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
+      <description>Explore new integrations, hands-on tutorials, and examples of building reliable applications.</description>
+    </item>
     <item>
       <title>How ZoomInfo keeps customer AI requests first in line with Temporal</title>
       <link>https://temporal.io/blog/a-conversation-with-zoominfo</link>
