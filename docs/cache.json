@@ -59,6 +59,18 @@
     "title": "The sync-head / async-tail pattern: fast APIs with durable execution using  Temporal Update-With-Start",
     "url": "https://temporal.io/blog/fast-apis-with-durable-execution-using-temporal-update-with-start"
   },
+  "https://temporal.io/blog/focus-on-the-workflow-pay-for-the-actions": {
+    "date": "2026-12-01T12:00:00+00:00",
+    "description": "Learn how Temporal Cloud Actions make usage-based pricing easier to forecast, track, and optimize around the Workflows your application runs.",
+    "title": "Focus on the Workflow. Pay for the Actions.",
+    "url": "https://temporal.io/blog/focus-on-the-workflow-pay-for-the-actions"
+  },
+  "https://temporal.io/blog/how-temporal-cloud-replaced-cross-namespace-activities-with-nexus": {
+    "date": "2026-12-01T12:00:00+00:00",
+    "description": "Temporal Cloud replaced about 70 cross-Namespace Activities with Nexus Operations. See what changed, how debugging got easier, and what to plan for.",
+    "title": "How Temporal Cloud moved cross-Namespace calls to Nexus",
+    "url": "https://temporal.io/blog/how-temporal-cloud-replaced-cross-namespace-activities-with-nexus"
+  },
   "https://temporal.io/blog/how-to-aggregate-test-results-across-teams-with-temporal-nexus": {
     "date": "2026-11-20T12:00:00+00:00",
     "description": "How Temporalâs Release Engineering team used a Nexus Operation and a shared report format to collect test results from many teams in one place.",

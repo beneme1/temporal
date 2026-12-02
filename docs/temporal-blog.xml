@@ -6,7 +6,21 @@
     <description>Articles from temporal.io/blog, scraped by a GitHub Actions workflow.</description>
     <language>en</language>
     <atom:link href="https://beneme1.github.io/temporal/temporal-blog.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 24 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>How Temporal Cloud moved cross-Namespace calls to Nexus</title>
+      <link>https://temporal.io/blog/how-temporal-cloud-replaced-cross-namespace-activities-with-nexus</link>
+      <guid isPermaLink="true">https://temporal.io/blog/how-temporal-cloud-replaced-cross-namespace-activities-with-nexus</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Temporal Cloud replaced about 70 cross-Namespace Activities with Nexus Operations. See what changed, how debugging got easier, and what to plan for.</description>
+    </item>
+    <item>
+      <title>Focus on the Workflow. Pay for the Actions.</title>
+      <link>https://temporal.io/blog/focus-on-the-workflow-pay-for-the-actions</link>
+      <guid isPermaLink="true">https://temporal.io/blog/focus-on-the-workflow-pay-for-the-actions</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Learn how Temporal Cloud Actions make usage-based pricing easier to forecast, track, and optimize around the Workflows your application runs.</description>
+    </item>
     <item>
       <title>Durable Digest: November 2026</title>
       <link>https://temporal.io/blog/durable-digest-november-highlights</link>
