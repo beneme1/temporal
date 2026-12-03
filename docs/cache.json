@@ -77,6 +77,12 @@
     "title": "Aggregate test results across teams with Temporal Nexus",
     "url": "https://temporal.io/blog/how-to-aggregate-test-results-across-teams-with-temporal-nexus"
   },
+  "https://temporal.io/blog/idempotent-workflows-temporal": {
+    "date": "2026-12-02T12:00:00+00:00",
+    "description": "Idempotent Activities are the first step. Use Workflow IDs and derived Activity keys to make a Temporal Workflow idempotent across retries and Resets.",
+    "title": "How to make a Temporal Workflow idempotent",
+    "url": "https://temporal.io/blog/idempotent-workflows-temporal"
+  },
   "https://temporal.io/blog/measuring-temporal-workflow-health-with-opentelemetry-and-parseable": {
     "date": "2026-11-05T12:00:00+00:00",
     "description": "",

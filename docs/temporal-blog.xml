@@ -6,13 +6,13 @@
     <description>Articles from temporal.io/blog, scraped by a GitHub Actions workflow.</description>
     <language>en</language>
     <atom:link href="https://beneme1.github.io/temporal/temporal-blog.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 01 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:00:00 +0000</lastBuildDate>
     <item>
-      <title>How Temporal Cloud moved cross-Namespace calls to Nexus</title>
-      <link>https://temporal.io/blog/how-temporal-cloud-replaced-cross-namespace-activities-with-nexus</link>
-      <guid isPermaLink="true">https://temporal.io/blog/how-temporal-cloud-replaced-cross-namespace-activities-with-nexus</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
-      <description>Temporal Cloud replaced about 70 cross-Namespace Activities with Nexus Operations. See what changed, how debugging got easier, and what to plan for.</description>
+      <title>How to make a Temporal Workflow idempotent</title>
+      <link>https://temporal.io/blog/idempotent-workflows-temporal</link>
+      <guid isPermaLink="true">https://temporal.io/blog/idempotent-workflows-temporal</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Idempotent Activities are the first step. Use Workflow IDs and derived Activity keys to make a Temporal Workflow idempotent across retries and Resets.</description>
     </item>
     <item>
       <title>Focus on the Workflow. Pay for the Actions.</title>
@@ -20,6 +20,13 @@
       <guid isPermaLink="true">https://temporal.io/blog/focus-on-the-workflow-pay-for-the-actions</guid>
       <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
       <description>Learn how Temporal Cloud Actions make usage-based pricing easier to forecast, track, and optimize around the Workflows your application runs.</description>
+    </item>
+    <item>
+      <title>How Temporal Cloud moved cross-Namespace calls to Nexus</title>
+      <link>https://temporal.io/blog/how-temporal-cloud-replaced-cross-namespace-activities-with-nexus</link>
+      <guid isPermaLink="true">https://temporal.io/blog/how-temporal-cloud-replaced-cross-namespace-activities-with-nexus</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Temporal Cloud replaced about 70 cross-Namespace Activities with Nexus Operations. See what changed, how debugging got easier, and what to plan for.</description>
     </item>
     <item>
       <title>Durable Digest: November 2026</title>
