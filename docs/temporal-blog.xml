@@ -6,7 +6,14 @@
     <description>Articles from temporal.io/blog, scraped by a GitHub Actions workflow.</description>
     <language>en</language>
     <atom:link href="https://beneme1.github.io/temporal/temporal-blog.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 02 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>How to fix Temporal error TMPRL1100 from a Worker timezone</title>
+      <link>https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error</link>
+      <guid isPermaLink="true">https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+      <description>A same-day cutoff in Workflow code read the Workerâs timezone, so moving to UTC caused TMPRL1100 errors. Fix it by moving the decision into an Activity.</description>
+    </item>
     <item>
       <title>How to make a Temporal Workflow idempotent</title>
       <link>https://temporal.io/blog/idempotent-workflows-temporal</link>

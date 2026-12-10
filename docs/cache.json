@@ -131,6 +131,12 @@
     "title": "Temporal is named to the 2026 AI 100 as teams ask more of their AI infrastructure",
     "url": "https://temporal.io/blog/temporal-named-to-2026-ai-100"
   },
+  "https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error": {
+    "date": "2026-12-09T12:00:00+00:00",
+    "description": "A same-day cutoff in Workflow code read the Workerâs timezone, so moving to UTC caused TMPRL1100 errors. Fix it by moving the decision into an Activity.",
+    "title": "How to fix Temporal error TMPRL1100 from a Worker timezone",
+    "url": "https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error"
+  },
   "https://temporal.io/blog/who-needs-workflows-when-you-have-agents": {
     "date": "2026-11-10T12:00:00+00:00",
     "description": "See how Temporal gives AI agents a durable backbone for long-running enterprise workflows that require reliability, recovery, and auditability.",
