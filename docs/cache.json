@@ -107,6 +107,12 @@
     "title": "Securing self-hosted Temporal cross-cluster replication with mTLS",
     "url": "https://temporal.io/blog/securing-self-hosted-temporal-cross-cluster-replication-with-mtls"
   },
+  "https://temporal.io/blog/securing-temporal-cross-cluster-replication-with-jwt": {
+    "date": "2026-12-11T12:00:00+00:00",
+    "description": "Learn how to secure self-hosted Temporal cross-cluster replication with JWT authentication using a custom TokenProvider, Keycloak, and TLS.",
+    "title": "Securing Temporal cross-cluster replication with JWT",
+    "url": "https://temporal.io/blog/securing-temporal-cross-cluster-replication-with-jwt"
+  },
   "https://temporal.io/blog/security-that-compounds": {
     "date": "2026-11-18T12:00:00+00:00",
     "description": "See how Temporalâs security team combines AI agents, shared security knowledge, and deterministic controls to investigate risks and scale security work.",
@@ -130,6 +136,12 @@
     "description": "Temporal joins the inaugural 2026 AI 100. Why reliability and Durable Execution matter as AI agents run for weeks and must survive failures in production.",
     "title": "Temporal is named to the 2026 AI 100 as teams ask more of their AI infrastructure",
     "url": "https://temporal.io/blog/temporal-named-to-2026-ai-100"
+  },
+  "https://temporal.io/blog/the-durable-execution-behind-always-on-agents": {
+    "date": "2026-12-11T12:00:00+00:00",
+    "description": "Learn how Temporalâs Durable Execution keeps always-on AI agents running reliably across crashes, scheduled tasks, and long waits for human approval.",
+    "title": "The Durable Execution behind always-on agents",
+    "url": "https://temporal.io/blog/the-durable-execution-behind-always-on-agents"
   },
   "https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error": {
     "date": "2026-12-09T12:00:00+00:00",

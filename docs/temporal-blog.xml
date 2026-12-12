@@ -6,7 +6,21 @@
     <description>Articles from temporal.io/blog, scraped by a GitHub Actions workflow.</description>
     <language>en</language>
     <atom:link href="https://beneme1.github.io/temporal/temporal-blog.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Securing Temporal cross-cluster replication with JWT</title>
+      <link>https://temporal.io/blog/securing-temporal-cross-cluster-replication-with-jwt</link>
+      <guid isPermaLink="true">https://temporal.io/blog/securing-temporal-cross-cluster-replication-with-jwt</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Learn how to secure self-hosted Temporal cross-cluster replication with JWT authentication using a custom TokenProvider, Keycloak, and TLS.</description>
+    </item>
+    <item>
+      <title>The Durable Execution behind always-on agents</title>
+      <link>https://temporal.io/blog/the-durable-execution-behind-always-on-agents</link>
+      <guid isPermaLink="true">https://temporal.io/blog/the-durable-execution-behind-always-on-agents</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Learn how Temporalâs Durable Execution keeps always-on AI agents running reliably across crashes, scheduled tasks, and long waits for human approval.</description>
+    </item>
     <item>
       <title>How to fix Temporal error TMPRL1100 from a Worker timezone</title>
       <link>https://temporal.io/blog/the-workflow-activity-boundary-explained-through-trial-and-error</link>
