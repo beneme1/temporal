@@ -29,6 +29,12 @@
     "title": "Building a reliable AI agent with OSCAR",
     "url": "https://temporal.io/blog/building-a-reliable-ai-agent-with-oscar"
   },
+  "https://temporal.io/blog/december-2026-temporal-product-edition": {
+    "date": "2026-12-14T12:00:00+00:00",
+    "description": "Temporal Labs is here, Temporal Cloud gets a monthly usage credit, and a round of updates to help you build, ship, and run durable apps and agents.",
+    "title": "The December 2026 Temporal Product Edition",
+    "url": "https://temporal.io/blog/december-2026-temporal-product-edition"
+  },
   "https://temporal.io/blog/durable-digest-november-highlights": {
     "date": "2026-11-24T12:00:00+00:00",
     "description": "Explore new integrations, hands-on tutorials, and examples of building reliable applications.",
