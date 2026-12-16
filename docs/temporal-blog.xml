@@ -6,7 +6,14 @@
     <description>Articles from temporal.io/blog, scraped by a GitHub Actions workflow.</description>
     <language>en</language>
     <atom:link href="https://beneme1.github.io/temporal/temporal-blog.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 14 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Get $5 of Temporal Cloud usage free every month</title>
+      <link>https://temporal.io/blog/temporal-cloud-monthly-usage-credit</link>
+      <guid isPermaLink="true">https://temporal.io/blog/temporal-cloud-monthly-usage-credit</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Paygo accounts with Developer support now get $5 in Temporal Cloud usage credit every month, about 100,000 Actions, so small projects keep running for free.</description>
+    </item>
     <item>
       <title>The December 2026 Temporal Product Edition</title>
       <link>https://temporal.io/blog/december-2026-temporal-product-edition</link>

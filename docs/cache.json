@@ -137,6 +137,12 @@
     "title": "Building Durable Execution into the production AI ecosystem",
     "url": "https://temporal.io/blog/temporal-ai-partner-ecosystem"
   },
+  "https://temporal.io/blog/temporal-cloud-monthly-usage-credit": {
+    "date": "2026-12-15T12:00:00+00:00",
+    "description": "Paygo accounts with Developer support now get $5 in Temporal Cloud usage credit every month, about 100,000 Actions, so small projects keep running for free.",
+    "title": "Get $5 of Temporal Cloud usage free every month",
+    "url": "https://temporal.io/blog/temporal-cloud-monthly-usage-credit"
+  },
   "https://temporal.io/blog/temporal-named-to-2026-ai-100": {
     "date": "2026-11-12T12:00:00+00:00",
     "description": "Temporal joins the inaugural 2026 AI 100. Why reliability and Durable Execution matter as AI agents run for weeks and must survive failures in production.",
