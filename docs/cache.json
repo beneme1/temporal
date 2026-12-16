@@ -23,6 +23,12 @@
     "title": "Temporal Cloud on Azure is now in Public Preview",
     "url": "https://temporal.io/blog/azure-publicpreview"
   },
+  "https://temporal.io/blog/bridging-kafka-to-temporal-with-signals": {
+    "date": "2026-12-16T12:00:00+00:00",
+    "description": "See how Avalara uses Temporal Signals to route Kafka replies to waiting Child Workflows, with durable timeouts and idempotent command handling.",
+    "title": "Bridging Kafka to Temporal with Signals",
+    "url": "https://temporal.io/blog/bridging-kafka-to-temporal-with-signals"
+  },
   "https://temporal.io/blog/building-a-reliable-ai-agent-with-oscar": {
     "date": "2026-11-18T12:00:00+00:00",
     "description": "Learn how to take a Spring AI agent from prototype to production with Temporal, adding durable execution, retries, observability, and human approval.",
@@ -82,6 +88,12 @@
     "description": "How Temporalâs Release Engineering team used a Nexus Operation and a shared report format to collect test results from many teams in one place.",
     "title": "Aggregate test results across teams with Temporal Nexus",
     "url": "https://temporal.io/blog/how-to-aggregate-test-results-across-teams-with-temporal-nexus"
+  },
+  "https://temporal.io/blog/how-to-keep-docs-code-examples-from-breaking-when-sdks-change": {
+    "date": "2026-12-16T12:00:00+00:00",
+    "description": "Temporalâs docs team now tests about 80% of the code on docs.temporal.io in CI. See how snipsync keeps examples working when an SDK changes.",
+    "title": "How Temporalâs docs team keeps code examples from breaking",
+    "url": "https://temporal.io/blog/how-to-keep-docs-code-examples-from-breaking-when-sdks-change"
   },
   "https://temporal.io/blog/idempotent-workflows-temporal": {
     "date": "2026-12-02T12:00:00+00:00",
