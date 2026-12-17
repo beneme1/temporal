@@ -95,6 +95,12 @@
     "title": "How Temporalâs docs team keeps code examples from breaking",
     "url": "https://temporal.io/blog/how-to-keep-docs-code-examples-from-breaking-when-sdks-change"
   },
+  "https://temporal.io/blog/how-we-built-durable-terabyte-scale-data-sync-with-temporal": {
+    "date": "2026-12-17T12:00:00+00:00",
+    "description": "See how Sprinto uses Temporal Activities, S3 streaming, and dedicated Task Queues to run about 380,000 Workflows a day and recover from sync failures.",
+    "title": "How we built durable, terabyte-scale data sync with Temporal",
+    "url": "https://temporal.io/blog/how-we-built-durable-terabyte-scale-data-sync-with-temporal"
+  },
   "https://temporal.io/blog/idempotent-workflows-temporal": {
     "date": "2026-12-02T12:00:00+00:00",
     "description": "Idempotent Activities are the first step. Use Workflow IDs and derived Activity keys to make a Temporal Workflow idempotent across retries and Resets.",
