@@ -1,4 +1,10 @@
 {
+  "https://temporal.io/blog/2026-durable-execution-mainstream": {
+    "date": "2026-12-22T12:00:00+00:00",
+    "description": "Durable Execution went mainstream in 2026. See what Temporal shipped and what teams built with it, from AI agents at scale to zero-downtime migrations.",
+    "title": "2026 in review: the year Durable Execution went mainstream",
+    "url": "https://temporal.io/blog/2026-durable-execution-mainstream"
+  },
   "https://temporal.io/blog/a-conversation-with-zoominfo": {
     "date": "2026-11-23T12:00:00+00:00",
     "description": "See how ZoomInfo uses Temporal to coordinate tens of thousands of concurrent AI agents, prioritize customer work, and manage retries at scale.",
